@@ -1,0 +1,5 @@
+﻿ip,ip_version,is_global,total_observations,total_event_count,sources,event_types,first_seen,last_seen,is_listed,threat_confidence,threat_categories,risk_score,severity
+192.0.2.10,4,False,1,15,firewall,connection_attempt,2026-11-28T10:15:00+00:00,2026-11-28T10:15:00+00:00,True,60,suspicious_activity,60.0,HIGH
+192.0.2.20,4,False,1,2,firewall,connection_attempt,2026-11-28T13:45:00+00:00,2026-11-28T13:45:00+00:00,False,0,,0,INFO
+198.51.100.25,4,False,2,55,ids; web_server,brute_force; failed_login,2026-11-28T11:20:00+00:00,2026-11-28T14:10:00+00:00,True,90,brute_force,90.0,CRITICAL
+203.0.113.50,4,False,1,40,ids,port_scan,2026-11-28T12:30:00+00:00,2026-11-28T12:30:00+00:00,True,75,port_scanning,75.0,HIGH

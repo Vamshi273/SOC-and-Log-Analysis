@@ -1,0 +1,132 @@
+{
+    "summary": {
+        "total_records": 5,
+        "invalid_records": 0,
+        "unique_ips": 4,
+        "listed_ips": 3,
+        "unlisted_ips": 1,
+        "severity_counts": {
+            "INFO": 1,
+            "LOW": 0,
+            "MEDIUM": 0,
+            "HIGH": 2,
+            "CRITICAL": 1
+        }
+    },
+    "results": [
+        {
+            "ip": "192.0.2.10",
+            "ip_version": 4,
+            "is_global": false,
+            "total_observations": 1,
+            "total_event_count": 15,
+            "sources": [
+                "firewall"
+            ],
+            "event_types": [
+                "connection_attempt"
+            ],
+            "first_seen": "2026-11-28T10:15:00+00:00",
+            "last_seen": "2026-11-28T10:15:00+00:00",
+            "is_listed": true,
+            "threat_confidence": 60,
+            "threat_categories": [
+                "suspicious_activity"
+            ],
+            "threat_matches": [
+                {
+                    "ip": "192.0.2.10",
+                    "category": "suspicious_activity",
+                    "confidence": 60,
+                    "description": "Simulated suspicious connection activity"
+                }
+            ],
+            "risk_score": 60.0,
+            "severity": "HIGH"
+        },
+        {
+            "ip": "192.0.2.20",
+            "ip_version": 4,
+            "is_global": false,
+            "total_observations": 1,
+            "total_event_count": 2,
+            "sources": [
+                "firewall"
+            ],
+            "event_types": [
+                "connection_attempt"
+            ],
+            "first_seen": "2026-11-28T13:45:00+00:00",
+            "last_seen": "2026-11-28T13:45:00+00:00",
+            "is_listed": false,
+            "threat_confidence": 0,
+            "threat_categories": [],
+            "threat_matches": [],
+            "risk_score": 0,
+            "severity": "INFO"
+        },
+        {
+            "ip": "198.51.100.25",
+            "ip_version": 4,
+            "is_global": false,
+            "total_observations": 2,
+            "total_event_count": 55,
+            "sources": [
+                "ids",
+                "web_server"
+            ],
+            "event_types": [
+                "brute_force",
+                "failed_login"
+            ],
+            "first_seen": "2026-11-28T11:20:00+00:00",
+            "last_seen": "2026-11-28T14:10:00+00:00",
+            "is_listed": true,
+            "threat_confidence": 90,
+            "threat_categories": [
+                "brute_force"
+            ],
+            "threat_matches": [
+                {
+                    "ip": "198.51.100.25",
+                    "category": "brute_force",
+                    "confidence": 90,
+                    "description": "Simulated repeated authentication failures"
+                }
+            ],
+            "risk_score": 90.0,
+            "severity": "CRITICAL"
+        },
+        {
+            "ip": "203.0.113.50",
+            "ip_version": 4,
+            "is_global": false,
+            "total_observations": 1,
+            "total_event_count": 40,
+            "sources": [
+                "ids"
+            ],
+            "event_types": [
+                "port_scan"
+            ],
+            "first_seen": "2026-11-28T12:30:00+00:00",
+            "last_seen": "2026-11-28T12:30:00+00:00",
+            "is_listed": true,
+            "threat_confidence": 75,
+            "threat_categories": [
+                "port_scanning"
+            ],
+            "threat_matches": [
+                {
+                    "ip": "203.0.113.50",
+                    "category": "port_scanning",
+                    "confidence": 75,
+                    "description": "Simulated port scanning activity"
+                }
+            ],
+            "risk_score": 75.0,
+            "severity": "HIGH"
+        }
+    ],
+    "invalid_records": []
+}

@@ -1,0 +1,24 @@
+﻿{
+    "feed_name": "Local Threat Intelligence Feed",
+    "description": "Simulated indicators for offline testing only",
+    "indicators": [
+        {
+            "ip": "192.0.2.10",
+            "category": "suspicious_activity",
+            "confidence": 60,
+            "description": "Simulated suspicious connection activity"
+        },
+        {
+            "ip": "198.51.100.25",
+            "category": "brute_force",
+            "confidence": 90,
+            "description": "Simulated repeated authentication failures"
+        },
+        {
+            "ip": "203.0.113.50",
+            "category": "port_scanning",
+            "confidence": 75,
+            "description": "Simulated port scanning activity"
+        }
+    ]
+}
