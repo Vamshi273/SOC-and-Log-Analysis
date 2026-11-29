@@ -1,0 +1,15 @@
+﻿type,value,risk_score,severity,suspicious,reasons,metadata
+ipv4,192.0.2.10,0,INFO,False,Reserved or special-purpose IP address,"{""ip_classification"": ""RESERVED""}"
+ipv4,198.51.100.25,0,INFO,False,Reserved or special-purpose IP address,"{""ip_classification"": ""RESERVED""}"
+ipv4,203.0.113.50,0,INFO,False,Reserved or special-purpose IP address,"{""ip_classification"": ""RESERVED""}"
+ipv4,192.168.1.25,0,INFO,False,Private IP address,"{""ip_classification"": ""PRIVATE""}"
+ipv6,2001:db8::1,0,INFO,False,Reserved or special-purpose IP address,"{""ip_classification"": ""RESERVED""}"
+domains,example.com,0,INFO,False,,{}
+domains,malware-update.example.net,60,HIGH,True,Suspicious domain keywords: malware,{}
+domains,updates.example.com,0,INFO,False,,{}
+urls,https://phishing-login.example.org/verify,60,HIGH,True,Suspicious URL keywords: phishing,"{""hostname"": ""phishing-login.example.org""}"
+urls,https://files.example.net/payload.exe,30,MEDIUM,True,Suspicious URL file extension: .exe,"{""hostname"": ""files.example.net""}"
+emails,security-alert@example.com,0,INFO,False,,"{""domain"": ""example.com"", ""local_part"": ""security-alert""}"
+hashes,d41d8cd98f00b204e9800998ecf8427e,0,INFO,False,Hash extracted; reputation requires external intelligence,"{""hash_type"": ""MD5""}"
+hashes,da39a3ee5e6b4b0d3255bfef95601890afd80709,0,INFO,False,Hash extracted; reputation requires external intelligence,"{""hash_type"": ""SHA1""}"
+hashes,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,INFO,False,Hash extracted; reputation requires external intelligence,"{""hash_type"": ""SHA256""}"

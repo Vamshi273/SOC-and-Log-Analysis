@@ -1,0 +1,188 @@
+{
+    "tool": "IOC Extractor",
+    "generated_at": "2026-11-29T15:19:59.077558+00:00",
+    "summary": {
+        "total_indicators": 14,
+        "suspicious_indicators": 3,
+        "severity_counts": {
+            "INFO": 11,
+            "LOW": 0,
+            "MEDIUM": 1,
+            "HIGH": 2,
+            "CRITICAL": 0
+        }
+    },
+    "findings": [
+        {
+            "type": "ipv4",
+            "value": "192.0.2.10",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [
+                "Reserved or special-purpose IP address"
+            ],
+            "metadata": {
+                "ip_classification": "RESERVED"
+            }
+        },
+        {
+            "type": "ipv4",
+            "value": "198.51.100.25",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [
+                "Reserved or special-purpose IP address"
+            ],
+            "metadata": {
+                "ip_classification": "RESERVED"
+            }
+        },
+        {
+            "type": "ipv4",
+            "value": "203.0.113.50",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [
+                "Reserved or special-purpose IP address"
+            ],
+            "metadata": {
+                "ip_classification": "RESERVED"
+            }
+        },
+        {
+            "type": "ipv4",
+            "value": "192.168.1.25",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [
+                "Private IP address"
+            ],
+            "metadata": {
+                "ip_classification": "PRIVATE"
+            }
+        },
+        {
+            "type": "ipv6",
+            "value": "2001:db8::1",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [
+                "Reserved or special-purpose IP address"
+            ],
+            "metadata": {
+                "ip_classification": "RESERVED"
+            }
+        },
+        {
+            "type": "domains",
+            "value": "example.com",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [],
+            "metadata": {}
+        },
+        {
+            "type": "domains",
+            "value": "malware-update.example.net",
+            "risk_score": 60,
+            "severity": "HIGH",
+            "suspicious": true,
+            "reasons": [
+                "Suspicious domain keywords: malware"
+            ],
+            "metadata": {}
+        },
+        {
+            "type": "domains",
+            "value": "updates.example.com",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [],
+            "metadata": {}
+        },
+        {
+            "type": "urls",
+            "value": "https://phishing-login.example.org/verify",
+            "risk_score": 60,
+            "severity": "HIGH",
+            "suspicious": true,
+            "reasons": [
+                "Suspicious URL keywords: phishing"
+            ],
+            "metadata": {
+                "hostname": "phishing-login.example.org"
+            }
+        },
+        {
+            "type": "urls",
+            "value": "https://files.example.net/payload.exe",
+            "risk_score": 30,
+            "severity": "MEDIUM",
+            "suspicious": true,
+            "reasons": [
+                "Suspicious URL file extension: .exe"
+            ],
+            "metadata": {
+                "hostname": "files.example.net"
+            }
+        },
+        {
+            "type": "emails",
+            "value": "security-alert@example.com",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [],
+            "metadata": {
+                "domain": "example.com",
+                "local_part": "security-alert"
+            }
+        },
+        {
+            "type": "hashes",
+            "value": "d41d8cd98f00b204e9800998ecf8427e",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [
+                "Hash extracted; reputation requires external intelligence"
+            ],
+            "metadata": {
+                "hash_type": "MD5"
+            }
+        },
+        {
+            "type": "hashes",
+            "value": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [
+                "Hash extracted; reputation requires external intelligence"
+            ],
+            "metadata": {
+                "hash_type": "SHA1"
+            }
+        },
+        {
+            "type": "hashes",
+            "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "risk_score": 0,
+            "severity": "INFO",
+            "suspicious": false,
+            "reasons": [
+                "Hash extracted; reputation requires external intelligence"
+            ],
+            "metadata": {
+                "hash_type": "SHA256"
+            }
+        }
+    ]
+}

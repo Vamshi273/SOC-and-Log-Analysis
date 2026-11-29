@@ -1,0 +1,14 @@
+﻿2026-11-29 09:15:22 INFO Connection from 192.0.2.10 to example.com
+2026-11-29 09:16:10 WARNING Suspicious connection to malware-update.example.net
+2026-11-29 09:17:35 ALERT Possible phishing URL detected: https://phishing-login.example.org/verify
+2026-11-29 09:18:42 ERROR Failed authentication from 198.51.100.25
+2026-11-29 09:19:15 WARNING Contact address: security-alert@example.com
+2026-11-29 09:20:30 ALERT Suspicious download: https://files.example.net/payload.exe
+2026-11-29 09:21:05 INFO File MD5: d41d8cd98f00b204e9800998ecf8427e
+2026-11-29 09:21:30 INFO File SHA1: da39a3ee5e6b4b0d3255bfef95601890afd80709
+2026-11-29 09:22:10 ALERT File SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-11-29 09:23:45 INFO External server: 203.0.113.50
+2026-11-29 09:24:20 INFO IPv6 connection: 2001:db8::1
+2026-11-29 09:25:00 WARNING Possible ransomware activity detected
+2026-11-29 09:26:15 INFO Internal workstation: 192.168.1.25
+2026-11-29 09:27:40 INFO Another domain: updates.example.com
