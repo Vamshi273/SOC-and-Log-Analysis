@@ -217,8 +217,3 @@ This project is intended for educational and defensive cybersecurity purposes.
 
 The included dataset contains simulated process activity. Detection results should not be interpreted as confirmation of a real security incident.
 
-## Author
-
-**Vamshi A N**
-
-GitHub: https://github.com/Vamshi273
