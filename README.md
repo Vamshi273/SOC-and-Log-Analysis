@@ -34,7 +34,7 @@ threat detection, incident investigation, and security automation.
 
 ## Project Status
 
-Under Development.
+Developed Successfully.
 
 ## Disclaimer
 
