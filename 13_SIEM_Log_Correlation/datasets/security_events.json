@@ -1,0 +1,91 @@
+﻿[
+  {
+    "timestamp": "2026-11-30T09:00:00Z",
+    "source": "windows_security",
+    "event_type": "LOGIN_FAILURE",
+    "username": "analyst",
+    "source_ip": "192.0.2.50",
+    "hostname": "WORKSTATION-01",
+    "description": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-11-30T09:01:00Z",
+    "source": "linux_auth",
+    "event_type": "LOGIN_FAILURE",
+    "username": "analyst",
+    "source_ip": "192.0.2.50",
+    "hostname": "LINUX-SERVER-01",
+    "description": "Authentication failure"
+  },
+  {
+    "timestamp": "2026-11-30T09:02:00Z",
+    "source": "windows_security",
+    "event_type": "LOGIN_FAILURE",
+    "username": "analyst",
+    "source_ip": "192.0.2.50",
+    "hostname": "WORKSTATION-01",
+    "description": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-11-30T09:03:00Z",
+    "source": "linux_auth",
+    "event_type": "LOGIN_FAILURE",
+    "username": "analyst",
+    "source_ip": "192.0.2.50",
+    "hostname": "LINUX-SERVER-01",
+    "description": "Authentication failure"
+  },
+  {
+    "timestamp": "2026-11-30T09:04:00Z",
+    "source": "windows_security",
+    "event_type": "LOGIN_FAILURE",
+    "username": "analyst",
+    "source_ip": "192.0.2.50",
+    "hostname": "WORKSTATION-01",
+    "description": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-11-30T09:05:00Z",
+    "source": "windows_security",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "analyst",
+    "source_ip": "192.0.2.50",
+    "hostname": "WORKSTATION-01",
+    "description": "Successful login after repeated failures"
+  },
+  {
+    "timestamp": "2026-11-30T09:10:00Z",
+    "source": "windows_security",
+    "event_type": "PRIVILEGE_ESCALATION",
+    "username": "analyst",
+    "hostname": "WORKSTATION-01",
+    "description": "User granted elevated privileges"
+  },
+  {
+    "timestamp": "2026-11-30T09:12:00Z",
+    "source": "endpoint_monitor",
+    "event_type": "PROCESS_EXECUTION",
+    "username": "analyst",
+    "hostname": "WORKSTATION-01",
+    "process_name": "mimikatz.exe",
+    "description": "Suspicious process execution"
+  },
+  {
+    "timestamp": "2026-11-30T09:20:00Z",
+    "source": "windows_security",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "admin",
+    "source_ip": "198.51.100.25",
+    "hostname": "SERVER-02",
+    "description": "Normal successful login"
+  },
+  {
+    "timestamp": "2026-11-30T09:25:00Z",
+    "source": "linux_auth",
+    "event_type": "LOGIN_FAILURE",
+    "username": "testuser",
+    "source_ip": "203.0.113.15",
+    "hostname": "LINUX-SERVER-02",
+    "description": "Single failed login"
+  }
+]

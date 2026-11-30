@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIEM Correlation Report</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 30px; background: #f4f5f8; }
+h1 { color: #20243a; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
+th { background: #252b45; color: white; }
+tr:nth-child(even) { background: #f2f2f2; }
+</style>
+</head>
+<body>
+<h1>SIEM Security Incident Report</h1>
+<p>Total correlated incidents: 4</p>
+<table>
+<thead>
+<tr><th>Title</th><th>Rule</th><th>Severity</th>
+<th>Risk Score</th><th>Events</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr><td>Successful Login After Repeated Failures</td><td>SUCCESS_AFTER_FAILURES</td><td>CRITICAL</td><td>100</td><td>6</td><td>Successful login from 192.0.2.50 followed repeated failed login attempts.</td></tr><tr><td>Privilege Escalation Detected</td><td>PRIVILEGE_ESCALATION</td><td>CRITICAL</td><td>90</td><td>1</td><td>Privilege escalation activity detected on WORKSTATION-01.</td></tr><tr><td>Possible Brute-Force Attack</td><td>BRUTE_FORCE</td><td>HIGH</td><td>77</td><td>5</td><td>5 failed login attempts from 192.0.2.50 within the configured window.</td></tr><tr><td>Suspicious Process Execution</td><td>SUSPICIOUS_PROCESS</td><td>HIGH</td><td>75</td><td>1</td><td>Potentially suspicious process mimikatz.exe executed.</td></tr>
+</tbody>
+</table>
+</body>
+</html>

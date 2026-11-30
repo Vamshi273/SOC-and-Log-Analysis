@@ -1,0 +1,5 @@
+﻿incident_id,title,rule_name,severity,risk_score,event_count,description
+b559bcaf-cdfc-4a19-bcf6-495d0bf22b96,Successful Login After Repeated Failures,SUCCESS_AFTER_FAILURES,CRITICAL,100,6,Successful login from 192.0.2.50 followed repeated failed login attempts.
+02171f19-4532-497b-bc63-9d4579ebb8c8,Privilege Escalation Detected,PRIVILEGE_ESCALATION,CRITICAL,90,1,Privilege escalation activity detected on WORKSTATION-01.
+71cc3501-b390-4bfc-aee3-4aee05d61b7c,Possible Brute-Force Attack,BRUTE_FORCE,HIGH,77,5,5 failed login attempts from 192.0.2.50 within the configured window.
+5adb7605-9270-499f-b976-292d75da8e17,Suspicious Process Execution,SUSPICIOUS_PROCESS,HIGH,75,1,Potentially suspicious process mimikatz.exe executed.

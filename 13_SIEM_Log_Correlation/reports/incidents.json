@@ -1,0 +1,253 @@
+{
+    "summary": {
+        "total_incidents": 4,
+        "critical": 2,
+        "high": 2,
+        "medium": 0,
+        "low": 0
+    },
+    "incidents": [
+        {
+            "incident_id": "b559bcaf-cdfc-4a19-bcf6-495d0bf22b96",
+            "title": "Successful Login After Repeated Failures",
+            "description": "Successful login from 192.0.2.50 followed repeated failed login attempts.",
+            "severity": "CRITICAL",
+            "risk_score": 100,
+            "rule_name": "SUCCESS_AFTER_FAILURES",
+            "created_at": "2026-11-30T06:55:33.299834+00:00",
+            "entities": {
+                "source_ip": [
+                    "192.0.2.50"
+                ],
+                "username": [
+                    "analyst"
+                ]
+            },
+            "events": [
+                {
+                    "event_id": "6762700a-7183-48a3-bf2b-a2cdf7c9f753",
+                    "timestamp": "2026-11-30T09:00:00+00:00",
+                    "source": "windows_security",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "WORKSTATION-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Failed login attempt",
+                    "raw_data": {}
+                },
+                {
+                    "event_id": "50db003c-bc16-461b-8ebe-57f1d4701b57",
+                    "timestamp": "2026-11-30T09:01:00+00:00",
+                    "source": "linux_auth",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "LINUX-SERVER-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Authentication failure",
+                    "raw_data": {}
+                },
+                {
+                    "event_id": "c89be968-3a0d-4bdd-a5a4-5e7d5b45e1f9",
+                    "timestamp": "2026-11-30T09:02:00+00:00",
+                    "source": "windows_security",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "WORKSTATION-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Failed login attempt",
+                    "raw_data": {}
+                },
+                {
+                    "event_id": "f46ffce4-5bf9-4af1-9c27-bcac783e3d90",
+                    "timestamp": "2026-11-30T09:03:00+00:00",
+                    "source": "linux_auth",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "LINUX-SERVER-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Authentication failure",
+                    "raw_data": {}
+                },
+                {
+                    "event_id": "a74f761c-30d4-49e6-bbe5-0d9f6ccd29ac",
+                    "timestamp": "2026-11-30T09:04:00+00:00",
+                    "source": "windows_security",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "WORKSTATION-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Failed login attempt",
+                    "raw_data": {}
+                },
+                {
+                    "event_id": "fdc54f12-8b9d-4c64-a438-fb834396fd15",
+                    "timestamp": "2026-11-30T09:05:00+00:00",
+                    "source": "windows_security",
+                    "event_type": "LOGIN_SUCCESS",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "WORKSTATION-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Successful login after repeated failures",
+                    "raw_data": {}
+                }
+            ]
+        },
+        {
+            "incident_id": "02171f19-4532-497b-bc63-9d4579ebb8c8",
+            "title": "Privilege Escalation Detected",
+            "description": "Privilege escalation activity detected on WORKSTATION-01.",
+            "severity": "CRITICAL",
+            "risk_score": 90,
+            "rule_name": "PRIVILEGE_ESCALATION",
+            "created_at": "2026-11-30T06:55:33.299843+00:00",
+            "entities": {
+                "username": [
+                    "analyst"
+                ],
+                "hostname": [
+                    "WORKSTATION-01"
+                ]
+            },
+            "events": [
+                {
+                    "event_id": "9fcc7a9d-4833-44fe-b943-379e2e106bba",
+                    "timestamp": "2026-11-30T09:10:00+00:00",
+                    "source": "windows_security",
+                    "event_type": "PRIVILEGE_ESCALATION",
+                    "username": "analyst",
+                    "source_ip": "",
+                    "hostname": "WORKSTATION-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "User granted elevated privileges",
+                    "raw_data": {}
+                }
+            ]
+        },
+        {
+            "incident_id": "71cc3501-b390-4bfc-aee3-4aee05d61b7c",
+            "title": "Possible Brute-Force Attack",
+            "description": "5 failed login attempts from 192.0.2.50 within the configured window.",
+            "severity": "HIGH",
+            "risk_score": 77,
+            "rule_name": "BRUTE_FORCE",
+            "created_at": "2026-11-30T06:55:33.299815+00:00",
+            "entities": {
+                "source_ip": [
+                    "192.0.2.50"
+                ]
+            },
+            "events": [
+                {
+                    "event_id": "6762700a-7183-48a3-bf2b-a2cdf7c9f753",
+                    "timestamp": "2026-11-30T09:00:00+00:00",
+                    "source": "windows_security",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "WORKSTATION-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Failed login attempt",
+                    "raw_data": {}
+                },
+                {
+                    "event_id": "50db003c-bc16-461b-8ebe-57f1d4701b57",
+                    "timestamp": "2026-11-30T09:01:00+00:00",
+                    "source": "linux_auth",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "LINUX-SERVER-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Authentication failure",
+                    "raw_data": {}
+                },
+                {
+                    "event_id": "c89be968-3a0d-4bdd-a5a4-5e7d5b45e1f9",
+                    "timestamp": "2026-11-30T09:02:00+00:00",
+                    "source": "windows_security",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "WORKSTATION-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Failed login attempt",
+                    "raw_data": {}
+                },
+                {
+                    "event_id": "f46ffce4-5bf9-4af1-9c27-bcac783e3d90",
+                    "timestamp": "2026-11-30T09:03:00+00:00",
+                    "source": "linux_auth",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "LINUX-SERVER-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Authentication failure",
+                    "raw_data": {}
+                },
+                {
+                    "event_id": "a74f761c-30d4-49e6-bbe5-0d9f6ccd29ac",
+                    "timestamp": "2026-11-30T09:04:00+00:00",
+                    "source": "windows_security",
+                    "event_type": "LOGIN_FAILURE",
+                    "username": "analyst",
+                    "source_ip": "192.0.2.50",
+                    "hostname": "WORKSTATION-01",
+                    "destination_ip": "",
+                    "process_name": "",
+                    "description": "Failed login attempt",
+                    "raw_data": {}
+                }
+            ]
+        },
+        {
+            "incident_id": "5adb7605-9270-499f-b976-292d75da8e17",
+            "title": "Suspicious Process Execution",
+            "description": "Potentially suspicious process mimikatz.exe executed.",
+            "severity": "HIGH",
+            "risk_score": 75,
+            "rule_name": "SUSPICIOUS_PROCESS",
+            "created_at": "2026-11-30T06:55:33.299848+00:00",
+            "entities": {
+                "hostname": [
+                    "WORKSTATION-01"
+                ],
+                "username": [
+                    "analyst"
+                ]
+            },
+            "events": [
+                {
+                    "event_id": "770d8c46-c435-4839-9b25-9053b202bc65",
+                    "timestamp": "2026-11-30T09:12:00+00:00",
+                    "source": "endpoint_monitor",
+                    "event_type": "PROCESS_EXECUTION",
+                    "username": "analyst",
+                    "source_ip": "",
+                    "hostname": "WORKSTATION-01",
+                    "destination_ip": "",
+                    "process_name": "mimikatz.exe",
+                    "description": "Suspicious process execution",
+                    "raw_data": {}
+                }
+            ]
+        }
+    ]
+}
