@@ -1,0 +1,970 @@
+{
+    "total_queries": 78,
+    "parsed_queries": 77,
+    "invalid_lines": 1,
+    "alerts": [
+        {
+            "rule_name": "Suspicious TLD",
+            "severity": "MEDIUM",
+            "description": "DNS query used a potentially risky TLD: .xyz",
+            "source_ip": "192.168.1.20",
+            "domains": [
+                "malicious-download.xyz"
+            ],
+            "event_count": 1,
+            "evidence": [
+                "2026-11-30T09:01:00|192.168.1.20|malicious-download.xyz|A|NOERROR|120|60"
+            ],
+            "risk_score": 35,
+            "timestamp": ""
+        },
+        {
+            "rule_name": "Suspicious TLD",
+            "severity": "MEDIUM",
+            "description": "DNS query used a potentially risky TLD: .top",
+            "source_ip": "192.168.1.21",
+            "domains": [
+                "update-service.top"
+            ],
+            "event_count": 1,
+            "evidence": [
+                "2026-11-30T09:01:05|192.168.1.21|update-service.top|A|NOERROR|130|60"
+            ],
+            "risk_score": 35,
+            "timestamp": ""
+        },
+        {
+            "rule_name": "DGA-like Domain",
+            "severity": "HIGH",
+            "description": "Domain contains a long, high-entropy label that may be algorithmically generated.",
+            "source_ip": "192.168.1.22",
+            "domains": [
+                "a8f3k9m2q7x5v1n6b4c0z8p2.net"
+            ],
+            "event_count": 1,
+            "evidence": [
+                "Label: a8f3k9m2q7x5v1n6b4c0z8p2",
+                "Entropy: 4.42",
+                "2026-11-30T09:01:10|192.168.1.22|a8f3k9m2q7x5v1n6b4c0z8p2.net|A|NXDOMAIN|0|0"
+            ],
+            "risk_score": 60,
+            "timestamp": ""
+        },
+        {
+            "rule_name": "DGA-like Domain",
+            "severity": "HIGH",
+            "description": "Domain contains a long, high-entropy label that may be algorithmically generated.",
+            "source_ip": "192.168.1.30",
+            "domains": [
+                "dghpcy1pcy1hlwxvbmclxn1ynrlc3qxmjm0nty3odkw.example.com"
+            ],
+            "event_count": 1,
+            "evidence": [
+                "Label: dghpcy1pcy1hlwxvbmclxn1ynrlc3qxmjm0nty3odkw",
+                "Entropy: 4.27",
+                "2026-11-30T09:02:00|192.168.1.30|dGhpcy1pcy1hLWxvbmcLXN1YnRlc3QxMjM0NTY3ODkw.example.com|TXT|NOERROR|512|0"
+            ],
+            "risk_score": 60,
+            "timestamp": ""
+        },
+        {
+            "rule_name": "DGA-like Domain",
+            "severity": "HIGH",
+            "description": "Domain contains a long, high-entropy label that may be algorithmically generated.",
+            "source_ip": "192.168.1.30",
+            "domains": [
+                "y29uzmlndxjhdglvbi1kyxrhlxnlz21lbnqtmdaxmjm0nty3odkw.example.com"
+            ],
+            "event_count": 1,
+            "evidence": [
+                "Label: y29uzmlndxjhdglvbi1kyxrhlxnlz21lbnqtmdaxmjm0nty3odkw",
+                "Entropy: 4.46",
+                "2026-11-30T09:02:10|192.168.1.30|Y29uZmlndXJhdGlvbi1kYXRhLXNlZ21lbnQtMDAxMjM0NTY3ODkw.example.com|TXT|NOERROR|512|0"
+            ],
+            "risk_score": 60,
+            "timestamp": ""
+        },
+        {
+            "rule_name": "DGA-like Domain",
+            "severity": "HIGH",
+            "description": "Domain contains a long, high-entropy label that may be algorithmically generated.",
+            "source_ip": "192.168.1.30",
+            "domains": [
+                "c2vjdxjpdhktdgvszw1ldhj5lxbhewxvywqtmdaxmjm0nty3odkw.example.com"
+            ],
+            "event_count": 1,
+            "evidence": [
+                "Label: c2vjdxjpdhktdgvszw1ldhj5lxbhewxvywqtmdaxmjm0nty3odkw",
+                "Entropy: 4.46",
+                "2026-11-30T09:02:20|192.168.1.30|c2VjdXJpdHktdGVsZW1ldHJ5LXBheWxvYWQtMDAxMjM0NTY3ODkw.example.com|TXT|NOERROR|512|0"
+            ],
+            "risk_score": 60,
+            "timestamp": ""
+        },
+        {
+            "rule_name": "Possible DNS Tunneling",
+            "severity": "CRITICAL",
+            "description": "Multiple unusually long or high-entropy DNS queries detected from one source.",
+            "source_ip": "192.168.1.30",
+            "domains": [
+                "c2vjdxjpdhktdgvszw1ldhj5lxbhewxvywqtmdaxmjm0nty3odkw.example.com",
+                "dghpcy1pcy1hlwxvbmclxn1ynrlc3qxmjm0nty3odkw.example.com",
+                "y29uzmlndxjhdglvbi1kyxrhlxnlz21lbnqtmdaxmjm0nty3odkw.example.com"
+            ],
+            "event_count": 3,
+            "evidence": [
+                "dghpcy1pcy1hlwxvbmclxn1ynrlc3qxmjm0nty3odkw.example.com (55 characters)",
+                "y29uzmlndxjhdglvbi1kyxrhlxnlz21lbnqtmdaxmjm0nty3odkw.example.com (64 characters)",
+                "c2vjdxjpdhktdgvszw1ldhj5lxbhewxvywqtmdaxmjm0nty3odkw.example.com (64 characters)"
+            ],
+            "risk_score": 85,
+            "timestamp": ""
+        },
+        {
+            "rule_name": "High-Volume DNS Queries",
+            "severity": "HIGH",
+            "description": "At least 50 DNS queries were observed from one source within five minutes.",
+            "source_ip": "192.168.1.40",
+            "domains": [
+                "api.example.com"
+            ],
+            "event_count": 55,
+            "evidence": [
+                "Window: 2026-11-30T09:05:00 to 2026-11-30T09:07:42",
+                "Query count: 55"
+            ],
+            "risk_score": 70,
+            "timestamp": ""
+        },
+        {
+            "rule_name": "NXDOMAIN Spike",
+            "severity": "HIGH",
+            "description": "Repeated requests for nonexistent domains may indicate DGA activity or DNS misconfiguration.",
+            "source_ip": "192.168.1.50",
+            "domains": [
+                "unknown-0.nonexistent-domain.test",
+                "unknown-1.nonexistent-domain.test",
+                "unknown-10.nonexistent-domain.test",
+                "unknown-11.nonexistent-domain.test",
+                "unknown-2.nonexistent-domain.test",
+                "unknown-3.nonexistent-domain.test",
+                "unknown-4.nonexistent-domain.test",
+                "unknown-5.nonexistent-domain.test",
+                "unknown-6.nonexistent-domain.test",
+                "unknown-7.nonexistent-domain.test",
+                "unknown-8.nonexistent-domain.test",
+                "unknown-9.nonexistent-domain.test"
+            ],
+            "event_count": 12,
+            "evidence": [
+                "NXDOMAIN responses: 12",
+                "Unique domains: 12"
+            ],
+            "risk_score": 70,
+            "timestamp": ""
+        }
+    ],
+    "queries": [
+        {
+            "timestamp": "2026-11-30 09:00:00",
+            "source_ip": "192.168.1.10",
+            "query": "google.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 120,
+            "ttl": 300,
+            "raw": "2026-11-30T09:00:00|192.168.1.10|google.com|A|NOERROR|120|300"
+        },
+        {
+            "timestamp": "2026-11-30 09:00:05",
+            "source_ip": "192.168.1.11",
+            "query": "microsoft.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 140,
+            "ttl": 300,
+            "raw": "2026-11-30T09:00:05|192.168.1.11|microsoft.com|A|NOERROR|140|300"
+        },
+        {
+            "timestamp": "2026-11-30 09:00:10",
+            "source_ip": "192.168.1.12",
+            "query": "github.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 110,
+            "ttl": 300,
+            "raw": "2026-11-30T09:00:10|192.168.1.12|github.com|A|NOERROR|110|300"
+        },
+        {
+            "timestamp": "2026-11-30 09:00:15",
+            "source_ip": "192.168.1.13",
+            "query": "wikipedia.org",
+            "query_type": "AAAA",
+            "response_code": "NOERROR",
+            "response_size": 180,
+            "ttl": 300,
+            "raw": "2026-11-30T09:00:15|192.168.1.13|wikipedia.org|AAAA|NOERROR|180|300"
+        },
+        {
+            "timestamp": "2026-11-30 09:01:00",
+            "source_ip": "192.168.1.20",
+            "query": "malicious-download.xyz",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 120,
+            "ttl": 60,
+            "raw": "2026-11-30T09:01:00|192.168.1.20|malicious-download.xyz|A|NOERROR|120|60"
+        },
+        {
+            "timestamp": "2026-11-30 09:01:05",
+            "source_ip": "192.168.1.21",
+            "query": "update-service.top",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 130,
+            "ttl": 60,
+            "raw": "2026-11-30T09:01:05|192.168.1.21|update-service.top|A|NOERROR|130|60"
+        },
+        {
+            "timestamp": "2026-11-30 09:01:10",
+            "source_ip": "192.168.1.22",
+            "query": "a8f3k9m2q7x5v1n6b4c0z8p2.net",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:01:10|192.168.1.22|a8f3k9m2q7x5v1n6b4c0z8p2.net|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:02:00",
+            "source_ip": "192.168.1.30",
+            "query": "dGhpcy1pcy1hLWxvbmcLXN1YnRlc3QxMjM0NTY3ODkw.example.com",
+            "query_type": "TXT",
+            "response_code": "NOERROR",
+            "response_size": 512,
+            "ttl": 0,
+            "raw": "2026-11-30T09:02:00|192.168.1.30|dGhpcy1pcy1hLWxvbmcLXN1YnRlc3QxMjM0NTY3ODkw.example.com|TXT|NOERROR|512|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:02:10",
+            "source_ip": "192.168.1.30",
+            "query": "Y29uZmlndXJhdGlvbi1kYXRhLXNlZ21lbnQtMDAxMjM0NTY3ODkw.example.com",
+            "query_type": "TXT",
+            "response_code": "NOERROR",
+            "response_size": 512,
+            "ttl": 0,
+            "raw": "2026-11-30T09:02:10|192.168.1.30|Y29uZmlndXJhdGlvbi1kYXRhLXNlZ21lbnQtMDAxMjM0NTY3ODkw.example.com|TXT|NOERROR|512|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:02:20",
+            "source_ip": "192.168.1.30",
+            "query": "c2VjdXJpdHktdGVsZW1ldHJ5LXBheWxvYWQtMDAxMjM0NTY3ODkw.example.com",
+            "query_type": "TXT",
+            "response_code": "NOERROR",
+            "response_size": 512,
+            "ttl": 0,
+            "raw": "2026-11-30T09:02:20|192.168.1.30|c2VjdXJpdHktdGVsZW1ldHJ5LXBheWxvYWQtMDAxMjM0NTY3ODkw.example.com|TXT|NOERROR|512|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:00",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:00|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:03",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:03|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:06",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:06|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:09",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:09|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:12",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:12|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:15",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:15|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:18",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:18|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:21",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:21|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:24",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:24|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:27",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:27|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:30",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:30|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:33",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:33|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:36",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:36|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:39",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:39|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:42",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:42|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:45",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:45|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:48",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:48|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:51",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:51|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:54",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:54|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:05:57",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:05:57|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:00",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:00|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:03",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:03|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:06",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:06|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:09",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:09|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:12",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:12|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:15",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:15|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:18",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:18|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:21",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:21|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:24",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:24|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:27",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:27|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:30",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:30|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:33",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:33|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:36",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:36|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:39",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:39|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:42",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:42|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:45",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:45|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:48",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:48|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:51",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:51|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:54",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:54|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:06:57",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:06:57|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:00",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:00|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:03",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:03|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:06",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:06|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:09",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:09|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:12",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:12|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:15",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:15|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:18",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:18|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:21",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:21|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:24",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:24|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:27",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:27|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:30",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:30|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:33",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:33|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:36",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:36|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:39",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:39|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:07:42",
+            "source_ip": "192.168.1.40",
+            "query": "api.example.com",
+            "query_type": "A",
+            "response_code": "NOERROR",
+            "response_size": 100,
+            "ttl": 120,
+            "raw": "2026-11-30T09:07:42|192.168.1.40|api.example.com|A|NOERROR|100|120"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:00",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-0.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:00|192.168.1.50|unknown-0.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:05",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-1.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:05|192.168.1.50|unknown-1.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:10",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-2.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:10|192.168.1.50|unknown-2.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:15",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-3.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:15|192.168.1.50|unknown-3.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:20",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-4.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:20|192.168.1.50|unknown-4.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:25",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-5.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:25|192.168.1.50|unknown-5.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:30",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-6.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:30|192.168.1.50|unknown-6.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:35",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-7.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:35|192.168.1.50|unknown-7.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:40",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-8.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:40|192.168.1.50|unknown-8.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:45",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-9.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:45|192.168.1.50|unknown-9.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:50",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-10.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:50|192.168.1.50|unknown-10.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        },
+        {
+            "timestamp": "2026-11-30 09:10:55",
+            "source_ip": "192.168.1.50",
+            "query": "unknown-11.nonexistent-domain.test",
+            "query_type": "A",
+            "response_code": "NXDOMAIN",
+            "response_size": 0,
+            "ttl": 0,
+            "raw": "2026-11-30T09:10:55|192.168.1.50|unknown-11.nonexistent-domain.test|A|NXDOMAIN|0|0"
+        }
+    ],
+    "summary": {
+        "total_alerts": 9,
+        "severity_distribution": {
+            "MEDIUM": 2,
+            "HIGH": 6,
+            "CRITICAL": 1
+        },
+        "rule_distribution": {
+            "Suspicious TLD": 2,
+            "DGA-like Domain": 4,
+            "Possible DNS Tunneling": 1,
+            "High-Volume DNS Queries": 1,
+            "NXDOMAIN Spike": 1
+        },
+        "top_source_ips": {
+            "192.168.1.40": 55,
+            "192.168.1.50": 12,
+            "192.168.1.30": 3,
+            "192.168.1.10": 1,
+            "192.168.1.11": 1,
+            "192.168.1.12": 1,
+            "192.168.1.13": 1,
+            "192.168.1.20": 1,
+            "192.168.1.21": 1,
+            "192.168.1.22": 1
+        },
+        "unique_source_ips": 10,
+        "unique_domains": 23,
+        "nxdomain_queries": 13
+    },
+    "generated_at": "2026-11-30T18:04:45.836711+05:30"
+}
