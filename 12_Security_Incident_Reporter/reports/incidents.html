@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Incident Report</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; background: #f1f5f9; color: #172033; }
+header { background: #172554; color: white; padding: 28px 5%; }
+main { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
+.stats { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 25px; }
+.stat { background: white; padding: 18px; border-radius: 9px; flex: 1; min-width: 130px; }
+.stat strong { display: block; font-size: 28px; margin-top: 8px; }
+.incident { background: white; padding: 24px; margin-bottom: 22px; border-radius: 10px; border-left: 5px solid #64748b; }
+.incident-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.incident-heading h2 { margin-right: auto; }
+.badge { padding: 6px 10px; border-radius: 5px; font-size: 12px; font-weight: bold; }
+.critical { background: #fee2e2; color: #991b1b; }
+.high { background: #ffedd5; color: #9a3412; }
+.medium { background: #fef3c7; color: #92400e; }
+.low { background: #dcfce7; color: #166534; }
+.status { background: #dbeafe; color: #1e40af; }
+h3 { margin-top: 25px; }
+li { margin: 8px 0; overflow-wrap: anywhere; }
+footer { text-align: center; padding: 25px; color: #64748b; }
+</style>
+</head>
+<body>
+<header>
+<h1>Security Incident Report</h1>
+<p>Incident management and investigation summary</p>
+</header>
+<main>
+<section class="stats">
+<div class="stat">Total Incidents<strong>3</strong></div>
+<div class="stat">Critical<strong>1</strong></div>
+<div class="stat">High<strong>1</strong></div>
+<div class="stat">Open<strong>3</strong></div>
+</section>
+
+            <article class="incident">
+                <div class="incident-heading">
+                    <h2>Suspicious DNS Queries</h2>
+                    <span class="badge medium">MEDIUM</span>
+                    <span class="badge status">OPEN</span>
+                </div>
+                <p><strong>ID:</strong> 168c6517-6334-4be6-be2b-aada924da013</p>
+                <p><strong>Category:</strong> NETWORK_INTRUSION</p>
+                <p><strong>Description:</strong> Repeated queries to a simulated suspicious domain detected.</p>
+                <p><strong>Reported by:</strong> Security Monitor</p>
+                <p><strong>Assigned to:</strong> Unassigned</p>
+                <p><strong>Affected assets:</strong> DNS Server 01</p>
+                <p><strong>Created:</strong> 2026-11-30T06:33:58.773000+00:00</p>
+                <p><strong>Updated:</strong> 2026-11-30T06:33:58.773009+00:00</p>
+                <p><strong>Root cause:</strong> Not recorded</p>
+                <p><strong>Remediation:</strong> Not recorded</p>
+                <h3>Evidence (0)</h3>
+                <ul><li>No evidence recorded.</li></ul>
+                <h3>Timeline (0)</h3>
+                <ul><li>No timeline entries.</li></ul>
+            </article>
+
+            <article class="incident">
+                <div class="incident-heading">
+                    <h2>Suspicious PowerShell Execution</h2>
+                    <span class="badge critical">CRITICAL</span>
+                    <span class="badge status">OPEN</span>
+                </div>
+                <p><strong>ID:</strong> a9e55f94-579c-4e80-aac4-1289727782b0</p>
+                <p><strong>Category:</strong> MALWARE</p>
+                <p><strong>Description:</strong> Unusual encoded PowerShell command detected during endpoint monitoring.</p>
+                <p><strong>Reported by:</strong> SOC Analyst</p>
+                <p><strong>Assigned to:</strong> Unassigned</p>
+                <p><strong>Affected assets:</strong> Workstation 05</p>
+                <p><strong>Created:</strong> 2026-11-30T06:33:55.417074+00:00</p>
+                <p><strong>Updated:</strong> 2026-11-30T06:33:55.417085+00:00</p>
+                <p><strong>Root cause:</strong> Not recorded</p>
+                <p><strong>Remediation:</strong> Not recorded</p>
+                <h3>Evidence (0)</h3>
+                <ul><li>No evidence recorded.</li></ul>
+                <h3>Timeline (0)</h3>
+                <ul><li>No timeline entries.</li></ul>
+            </article>
+
+            <article class="incident">
+                <div class="incident-heading">
+                    <h2>Multiple Failed SSH Logins</h2>
+                    <span class="badge high">HIGH</span>
+                    <span class="badge status">OPEN</span>
+                </div>
+                <p><strong>ID:</strong> d952cc90-cbec-4485-85cb-04b3a2c6a69d</p>
+                <p><strong>Category:</strong> BRUTE_FORCE</p>
+                <p><strong>Description:</strong> Repeated SSH authentication failures detected from a simulated external IP.</p>
+                <p><strong>Reported by:</strong> SOC Analyst</p>
+                <p><strong>Assigned to:</strong> Unassigned</p>
+                <p><strong>Affected assets:</strong> Linux Server 01</p>
+                <p><strong>Created:</strong> 2026-11-30T06:33:55.162974+00:00</p>
+                <p><strong>Updated:</strong> 2026-11-30T06:33:55.162987+00:00</p>
+                <p><strong>Root cause:</strong> Not recorded</p>
+                <p><strong>Remediation:</strong> Not recorded</p>
+                <h3>Evidence (0)</h3>
+                <ul><li>No evidence recorded.</li></ul>
+                <h3>Timeline (0)</h3>
+                <ul><li>No timeline entries.</li></ul>
+            </article>
+
+</main>
+<footer>Generated by Security Incident Reporter</footer>
+</body>
+</html>

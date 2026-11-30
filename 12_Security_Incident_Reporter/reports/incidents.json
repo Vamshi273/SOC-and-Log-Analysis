@@ -1,0 +1,65 @@
+[
+    {
+        "incident_id": "168c6517-6334-4be6-be2b-aada924da013",
+        "title": "Suspicious DNS Queries",
+        "description": "Repeated queries to a simulated suspicious domain detected.",
+        "category": "NETWORK_INTRUSION",
+        "severity": "MEDIUM",
+        "status": "OPEN",
+        "reported_by": "Security Monitor",
+        "assigned_to": null,
+        "affected_assets": [
+            "DNS Server 01"
+        ],
+        "created_at": "2026-11-30T06:33:58.773000+00:00",
+        "updated_at": "2026-11-30T06:33:58.773009+00:00",
+        "resolved_at": null,
+        "evidence": [],
+        "timeline": [],
+        "tags": [],
+        "root_cause": null,
+        "remediation": null
+    },
+    {
+        "incident_id": "a9e55f94-579c-4e80-aac4-1289727782b0",
+        "title": "Suspicious PowerShell Execution",
+        "description": "Unusual encoded PowerShell command detected during endpoint monitoring.",
+        "category": "MALWARE",
+        "severity": "CRITICAL",
+        "status": "OPEN",
+        "reported_by": "SOC Analyst",
+        "assigned_to": null,
+        "affected_assets": [
+            "Workstation 05"
+        ],
+        "created_at": "2026-11-30T06:33:55.417074+00:00",
+        "updated_at": "2026-11-30T06:33:55.417085+00:00",
+        "resolved_at": null,
+        "evidence": [],
+        "timeline": [],
+        "tags": [],
+        "root_cause": null,
+        "remediation": null
+    },
+    {
+        "incident_id": "d952cc90-cbec-4485-85cb-04b3a2c6a69d",
+        "title": "Multiple Failed SSH Logins",
+        "description": "Repeated SSH authentication failures detected from a simulated external IP.",
+        "category": "BRUTE_FORCE",
+        "severity": "HIGH",
+        "status": "OPEN",
+        "reported_by": "SOC Analyst",
+        "assigned_to": null,
+        "affected_assets": [
+            "Linux Server 01"
+        ],
+        "created_at": "2026-11-30T06:33:55.162974+00:00",
+        "updated_at": "2026-11-30T06:33:55.162987+00:00",
+        "resolved_at": null,
+        "evidence": [],
+        "timeline": [],
+        "tags": [],
+        "root_cause": null,
+        "remediation": null
+    }
+]

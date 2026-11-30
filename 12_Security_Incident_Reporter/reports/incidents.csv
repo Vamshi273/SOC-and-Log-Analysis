@@ -1,0 +1,4 @@
+﻿incident_id,title,category,severity,status,reported_by,assigned_to,affected_assets,created_at,updated_at,resolved_at,evidence_count,timeline_entries,root_cause,remediation
+168c6517-6334-4be6-be2b-aada924da013,Suspicious DNS Queries,NETWORK_INTRUSION,MEDIUM,OPEN,Security Monitor,,DNS Server 01,2026-11-30T06:33:58.773000+00:00,2026-11-30T06:33:58.773009+00:00,,0,0,,
+a9e55f94-579c-4e80-aac4-1289727782b0,Suspicious PowerShell Execution,MALWARE,CRITICAL,OPEN,SOC Analyst,,Workstation 05,2026-11-30T06:33:55.417074+00:00,2026-11-30T06:33:55.417085+00:00,,0,0,,
+d952cc90-cbec-4485-85cb-04b3a2c6a69d,Multiple Failed SSH Logins,BRUTE_FORCE,HIGH,OPEN,SOC Analyst,,Linux Server 01,2026-11-30T06:33:55.162974+00:00,2026-11-30T06:33:55.162987+00:00,,0,0,,
