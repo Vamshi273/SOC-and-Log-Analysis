@@ -1,0 +1,14 @@
+﻿{
+    "algorithm": "sha256",
+    "baseline_file": "baselines/integrity_baseline.json",
+    "exclude_directories": [
+        "__pycache__",
+        ".git",
+        ".venv",
+        "venv"
+    ],
+    "exclude_files": [
+        "*.pyc"
+    ],
+    "report_directory": "reports"
+}

@@ -1,0 +1,23 @@
+{
+    "created_at": "2026-11-30T05:51:17.664873+00:00",
+    "algorithm": "sha256",
+    "root_directory": "C:\\Users\\megha\\Desktop\\CS Projects\\New folder\\SOC-and-Log-Analysis\\11_File_Integrity_Monitoring\\datasets\\monitor_target",
+    "total_files": 3,
+    "files": {
+        "security_policy.txt": {
+            "hash": "0df9f7a01347908f72a4d7c42eb40b5f90cadb8aba1f993f7d2635c11dc7a16c",
+            "size": 77,
+            "modified_time": "2026-11-30T05:43:28.356091+00:00"
+        },
+        "system_config.txt": {
+            "hash": "435063ee1ea372c9e76f62f717aaf6127622f22b2b50c15dc6d0602539ba9bfc",
+            "size": 99,
+            "modified_time": "2026-11-30T05:45:47.256740+00:00"
+        },
+        "unknown_application.txt": {
+            "hash": "cac75fb2e3be5c95f4223d0c03fbdc18b2583fed104ed58e55797a70ad551215",
+            "size": 82,
+            "modified_time": "2026-11-30T05:45:56.675284+00:00"
+        }
+    }
+}

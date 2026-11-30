@@ -1,0 +1,3 @@
+﻿Unauthorized application detected
+Application: unknown.exe
+Status: Suspicious
